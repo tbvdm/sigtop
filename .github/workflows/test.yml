@@ -17,7 +17,6 @@ jobs:
           - ubuntu-26.04
           - ubuntu-26.04-arm
           - windows-latest
-          - windows-11-arm
         go:
           - '1.26'
           - '1.27'
