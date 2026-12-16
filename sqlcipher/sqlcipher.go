@@ -25,6 +25,8 @@ package sqlcipher
 // #cgo CPPFLAGS: -DSQLITE_THREADSAFE=1
 // #cgo openbsd CPPFLAGS: -DOMIT_MEMLOCK
 //
+// #cgo freebsd LDFLAGS: -lm
+//
 // #include <stdlib.h>
 //
 // #include "sqlite3.h"
